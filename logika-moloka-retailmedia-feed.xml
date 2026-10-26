@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-10-26T19:00:47+03:00">
+  <!-- Демонстрационный фид RetailMediaShop: реальные товары из официальных каталогов брендов. Идентификаторы заданы для стенда; цены не включены. -->
+  <shop>
+    <name>Логика молока</name>
+    <company>АО «Логика молока»</company>
+    <url>https://logikamoloka.ru/</url>
+    <categories>
+      <category id="1">Продукты питания</category>
+      <category id="10" parentId="1">Молочные продукты</category>
+      <category id="101" parentId="10">Молоко</category>
+      <category id="102" parentId="10">Кефир</category>
+      <category id="103" parentId="10">Йогурты</category>
+      <category id="104" parentId="10">Сливки и сливочные кремы</category>
+      <category id="105" parentId="10">Молочные коктейли</category>
+      <category id="106" parentId="10">Творожные десерты</category>
+    </categories>
+    <offers>
+      <offer id="lm-prostokvashino-milk-25-930" available="true">
+        <url>https://prostokvashino.ru/product/moloko-pasterizovannoe-2-5-930-ml/</url>
+        <picture>https://prostokvashino.ru/upload/resize_cache/iblock/6c7/640_640_0/cotqxoz89a90ocmq3ffwqff87zce3twk.png</picture>
+        <categoryId>101</categoryId>
+        <vendor>Простоквашино</vendor>
+        <name>Молоко «Простоквашино» пастеризованное 2,5%, 930 мл</name>
+        <description>Пастеризованное молоко жирностью 2,5%. Объём — 930 мл.</description>
+      </offer>
+      <offer id="lm-prostokvashino-kefir-25-930" available="true">
+        <url>https://prostokvashino.ru/product/kefir-2-5-930-g/</url>
+        <picture>https://prostokvashino.ru/upload/resize_cache/iblock/ed6/640_640_0/8hrxrbjax68k8llt6i5fg75i0inskeor.png</picture>
+        <categoryId>102</categoryId>
+        <vendor>Простоквашино</vendor>
+        <name>Кефир «Простоквашино» 2,5%, 930 г</name>
+        <description>Кефир жирностью 2,5% на кефирной закваске. Масса — 930 г.</description>
+      </offer>
+      <offer id="lm-prostokvashino-greek-yogurt-2-235" available="true">
+        <url>https://prostokvashino.ru/product/yogurt-prostokvashino-grecheskiy-2---235g/</url>
+        <picture>https://prostokvashino.ru/upload/resize_cache/iblock/e02/640_640_0/5tbujcrw7kqknoj7jiyt7vqi4boasxf7.png</picture>
+        <categoryId>103</categoryId>
+        <vendor>Простоквашино</vendor>
+        <name>Йогурт «Простоквашино» Греческий 2%, 235 г</name>
+        <description>Греческий йогурт из молока, сливок и закваски. Жирность — 2%, масса — 235 г.</description>
+      </offer>
+      <offer id="lm-petmol-cream-11-500" available="true">
+        <url>https://mypetmol.ru/ru/products/petmol-slivki-pitevye-11-500ml</url>
+        <picture>https://mypetmol.ru/static/product_variants/1/image/cream_11.png</picture>
+        <categoryId>104</categoryId>
+        <vendor>Петмол</vendor>
+        <name>Сливки «Петмол» для чая и кофе 11%, 500 мл</name>
+        <description>Питьевые сливки жирностью 11% для чая, кофе и кулинарии. Объём — 500 мл.</description>
+      </offer>
+      <offer id="lm-petmol-whipping-cream-33-500" available="true">
+        <url>https://mypetmol.ru/ru/products/petmol-slivki-pitevye-33-500ml</url>
+        <picture>https://mypetmol.ru/static/product_variants/6/image/cream_33.png</picture>
+        <categoryId>104</categoryId>
+        <vendor>Петмол</vendor>
+        <name>Крем сливочный «Петмол» для взбивания 33%, 500 мл</name>
+        <description>Сливочный крем жирностью 33% для взбивания и приготовления десертов. Объём — 500 мл.</description>
+      </offer>
+      <offer id="lm-petmol-cappuccino-milk-32-1000" available="true">
+        <url>https://mypetmol.ru/ru/products/petmol-moloko-3-2-1000ml</url>
+        <picture>https://mypetmol.ru/static/product_variants/9/image/moloko-3_2.png</picture>
+        <categoryId>101</categoryId>
+        <vendor>Петмол</vendor>
+        <name>Молоко «Петмол» для капучино 3,2%, 1000 мл</name>
+        <description>Молоко жирностью 3,2% для капучино и других кофейных напитков. Объём — 1000 мл.</description>
+      </offer>
+      <offer id="lm-rastishka-raspberry-milkshake-210" available="true">
+        <url>https://rastishka.ru/products/molochnyj-koktejl/molochnyy-kokteyl-malinovoe-morozhennoe-210g</url>
+        <picture>https://rastishka.ru/uploads/global/images/%D0%9C%D0%BE%D0%BB%D0%BE%D1%87%D0%BD%D1%8B%D0%B5%20%D0%BA%D0%BE%D0%BA%D1%82%D0%B5%D0%B9%D0%BB%D0%B8%20210/11.png</picture>
+        <categoryId>105</categoryId>
+        <vendor>Растишка</vendor>
+        <name>Молочный коктейль «Растишка» со вкусом малинового мороженого, 210 г</name>
+        <description>Детский молочный коктейль со вкусом малинового мороженого. Масса — 210 г.</description>
+      </offer>
+      <offer id="lm-rastishka-banana-strawberry-milkshake-210" available="true">
+        <url>https://rastishka.ru/products/molochnyj-koktejl/molochnyy-kokteyl-bananovo-klubnichnoe-morozhennoe-210g</url>
+        <picture>https://rastishka.ru/uploads/global/images/%D0%9C%D0%BE%D0%BB%D0%BE%D1%87%D0%BD%D1%8B%D0%B5%20%D0%BA%D0%BE%D0%BA%D1%82%D0%B5%D0%B9%D0%BB%D0%B8%20210/21.png</picture>
+        <categoryId>105</categoryId>
+        <vendor>Растишка</vendor>
+        <name>Молочный коктейль «Растишка» со вкусом бананово-клубничного мороженого, 210 г</name>
+        <description>Детский молочный коктейль со вкусом бананово-клубничного мороженого. Масса — 210 г.</description>
+      </offer>
+      <offer id="lm-rastishka-chocolate-milkshake-210" available="true">
+        <url>https://rastishka.ru/products/molochnyj-koktejl/molochnyy-kokteyl-shokoladnoe-morozhennoe-210g</url>
+        <picture>https://rastishka.ru/uploads/global/images/%D0%9C%D0%BE%D0%BB%D0%BE%D1%87%D0%BD%D1%8B%D0%B5%20%D0%BA%D0%BE%D0%BA%D1%82%D0%B5%D0%B9%D0%BB%D0%B8%20210/31.png</picture>
+        <categoryId>105</categoryId>
+        <vendor>Растишка</vendor>
+        <name>Молочный коктейль «Растишка» со вкусом шоколадного мороженого, 210 г</name>
+        <description>Детский молочный коктейль со вкусом шоколадного мороженого. Масса — 210 г.</description>
+      </offer>
+      <offer id="lm-danissimo-chocolate-curd-130" available="true">
+        <url>https://danissimo-club.ru/products/tvorozhnye-deserty-130g/tvorozhnyi-s-izyskannym-shokoladom</url>
+        <picture>https://danissimo-club.ru/db_connection/1/layer_item/1/taste/25/carousel/chocolate-big.png</picture>
+        <categoryId>106</categoryId>
+        <vendor>Даниссимо</vendor>
+        <name>Творожный десерт «Даниссимо» с изысканным шоколадом, 130 г</name>
+        <description>Сливочный творожный десерт с шоколадом. Масса — 130 г.</description>
+      </offer>
+      <offer id="lm-danissimo-chocolate-balls-curd-130" available="true">
+        <url>https://danissimo-club.ru/products/tvorozhnye-deserty-130g/tvorozhnyi-s-khrustyashchimi-sharikami-v-shokolade</url>
+        <picture>https://danissimo-club.ru/db_connection/1/layer_item/1/taste/26/carousel/chocolate-balls-big.png</picture>
+        <categoryId>106</categoryId>
+        <vendor>Даниссимо</vendor>
+        <name>Творожный десерт «Даниссимо» с хрустящими шариками в шоколаде, 130 г</name>
+        <description>Сливочный творожный десерт с хрустящими шариками, покрытыми шоколадом. Масса — 130 г.</description>
+      </offer>
+      <offer id="lm-danissimo-kiwi-curd-130" available="true">
+        <url>https://danissimo-club.ru/products/tvorozhnye-deserty-130g/tvorozhnyi-s-sochnym-kivi</url>
+        <picture>https://danissimo-club.ru/db_connection/1/layer_item/1/taste/27/carousel/kiwi-big.png</picture>
+        <categoryId>106</categoryId>
+        <vendor>Даниссимо</vendor>
+        <name>Творожный десерт «Даниссимо» Сочное киви, 130 г</name>
+        <description>Сливочный творожный десерт с кусочками киви. Масса — 130 г.</description>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
