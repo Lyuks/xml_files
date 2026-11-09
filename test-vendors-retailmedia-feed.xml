@@ -1,0 +1,365 @@
+<?xml version='1.0' encoding='utf-8'?>
+<yml_catalog date="2026-11-09T12:00:00+03:00">
+  <shop>
+    <name>ТЕСТОВЫЙ магазин Retail Media</name>
+    <company>ТЕСТОВЫЙ фид для проверки вендоров</company>
+    <url>https://example.com/</url>
+    <categories>
+      <category id="1">ТЕСТОВЫЕ товары — не для продажи</category>
+    </categories>
+    <offers>
+      <offer id="vendor-test-001" available="true">
+        <url>https://example.com/?test-offer=vendor-test-001</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+001</picture>
+        <categoryId>1</categoryId>
+        <vendor>Gran Castillo</vendor>
+        <name>ТЕСТОВЫЙ товар — Gran Castillo</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Gran Castillo. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-002" available="true">
+        <url>https://example.com/?test-offer=vendor-test-002</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+002</picture>
+        <categoryId>1</categoryId>
+        <vendor>Otard</vendor>
+        <name>ТЕСТОВЫЙ товар — Otard</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Otard. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-003" available="true">
+        <url>https://example.com/?test-offer=vendor-test-003</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+003</picture>
+        <categoryId>1</categoryId>
+        <vendor>Colle Belvedere</vendor>
+        <name>ТЕСТОВЫЙ товар — Colle Belvedere</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Colle Belvedere. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-004" available="true">
+        <url>https://example.com/?test-offer=vendor-test-004</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+004</picture>
+        <categoryId>1</categoryId>
+        <vendor>Rich</vendor>
+        <name>ТЕСТОВЫЙ товар — Rich</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Rich. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-005" available="true">
+        <url>https://example.com/?test-offer=vendor-test-005</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+005</picture>
+        <categoryId>1</categoryId>
+        <vendor>5 Океан</vendor>
+        <name>ТЕСТОВЫЙ товар — 5 Океан</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: 5 Океан. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-006" available="true">
+        <url>https://example.com/?test-offer=vendor-test-006</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+006</picture>
+        <categoryId>1</categoryId>
+        <vendor>Weiss-berg</vendor>
+        <name>ТЕСТОВЫЙ товар — Weiss-berg</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Weiss-berg. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-007" available="true">
+        <url>https://example.com/?test-offer=vendor-test-007</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+007</picture>
+        <categoryId>1</categoryId>
+        <vendor>Volfas</vendor>
+        <name>ТЕСТОВЫЙ товар — Volfas</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Volfas. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-008" available="true">
+        <url>https://example.com/?test-offer=vendor-test-008</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+008</picture>
+        <categoryId>1</categoryId>
+        <vendor>Старый Мельник</vendor>
+        <name>ТЕСТОВЫЙ товар — Старый Мельник</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Старый Мельник. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-009" available="true">
+        <url>https://example.com/?test-offer=vendor-test-009</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+009</picture>
+        <categoryId>1</categoryId>
+        <vendor>Тавридия</vendor>
+        <name>ТЕСТОВЫЙ товар — Тавридия</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Тавридия. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-010" available="true">
+        <url>https://example.com/?test-offer=vendor-test-010</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+010</picture>
+        <categoryId>1</categoryId>
+        <vendor>Castillo del Sol</vendor>
+        <name>ТЕСТОВЫЙ товар — Castillo del Sol</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Castillo del Sol. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-011" available="true">
+        <url>https://example.com/?test-offer=vendor-test-011</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+011</picture>
+        <categoryId>1</categoryId>
+        <vendor>Chivas Regal</vendor>
+        <name>ТЕСТОВЫЙ товар — Chivas Regal</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Chivas Regal. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-012" available="true">
+        <url>https://example.com/?test-offer=vendor-test-012</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+012</picture>
+        <categoryId>1</categoryId>
+        <vendor>Jacques Senaux</vendor>
+        <name>ТЕСТОВЫЙ товар — Jacques Senaux</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Jacques Senaux. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-013" available="true">
+        <url>https://example.com/?test-offer=vendor-test-013</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+013</picture>
+        <categoryId>1</categoryId>
+        <vendor>Xenta</vendor>
+        <name>ТЕСТОВЫЙ товар — Xenta</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Xenta. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-014" available="true">
+        <url>https://example.com/?test-offer=vendor-test-014</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+014</picture>
+        <categoryId>1</categoryId>
+        <vendor>Винлаб</vendor>
+        <name>ТЕСТОВЫЙ товар — Винлаб</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Винлаб. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-015" available="true">
+        <url>https://example.com/?test-offer=vendor-test-015</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+015</picture>
+        <categoryId>1</categoryId>
+        <vendor>Barcelo</vendor>
+        <name>ТЕСТОВЫЙ товар — Barcelo</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Barcelo. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-016" available="true">
+        <url>https://example.com/?test-offer=vendor-test-016</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+016</picture>
+        <categoryId>1</categoryId>
+        <vendor>Добрый</vendor>
+        <name>ТЕСТОВЫЙ товар — Добрый</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Добрый. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-017" available="true">
+        <url>https://example.com/?test-offer=vendor-test-017</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+017</picture>
+        <categoryId>1</categoryId>
+        <vendor>Fitzwilliam</vendor>
+        <name>ТЕСТОВЫЙ товар — Fitzwilliam</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Fitzwilliam. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-018" available="true">
+        <url>https://example.com/?test-offer=vendor-test-018</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+018</picture>
+        <categoryId>1</categoryId>
+        <vendor>Балтика</vendor>
+        <name>ТЕСТОВЫЙ товар — Балтика</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Балтика. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-019" available="true">
+        <url>https://example.com/?test-offer=vendor-test-019</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+019</picture>
+        <categoryId>1</categoryId>
+        <vendor>METRO CHEF</vendor>
+        <name>ТЕСТОВЫЙ товар — METRO CHEF</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: METRO CHEF. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-020" available="true">
+        <url>https://example.com/?test-offer=vendor-test-020</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+020</picture>
+        <categoryId>1</categoryId>
+        <vendor>RIOBA</vendor>
+        <name>ТЕСТОВЫЙ товар — RIOBA</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: RIOBA. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-021" available="true">
+        <url>https://example.com/?test-offer=vendor-test-021</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+021</picture>
+        <categoryId>1</categoryId>
+        <vendor>Боржоми</vendor>
+        <name>ТЕСТОВЫЙ товар — Боржоми</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Боржоми. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-022" available="true">
+        <url>https://example.com/?test-offer=vendor-test-022</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+022</picture>
+        <categoryId>1</categoryId>
+        <vendor>xiaomi</vendor>
+        <name>ТЕСТОВЫЙ товар — xiaomi</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: xiaomi. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-023" available="true">
+        <url>https://example.com/?test-offer=vendor-test-023</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+023</picture>
+        <categoryId>1</categoryId>
+        <vendor>logitech</vendor>
+        <name>ТЕСТОВЫЙ товар — logitech</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: logitech. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-024" available="true">
+        <url>https://example.com/?test-offer=vendor-test-024</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+024</picture>
+        <categoryId>1</categoryId>
+        <vendor>Eglo</vendor>
+        <name>ТЕСТОВЫЙ товар — Eglo</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Eglo. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-025" available="true">
+        <url>https://example.com/?test-offer=vendor-test-025</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+025</picture>
+        <categoryId>1</categoryId>
+        <vendor>SOLEN</vendor>
+        <name>ТЕСТОВЫЙ товар — SOLEN</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: SOLEN. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-026" available="true">
+        <url>https://example.com/?test-offer=vendor-test-026</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+026</picture>
+        <categoryId>1</categoryId>
+        <vendor>PATISLOVE</vendor>
+        <name>ТЕСТОВЫЙ товар — PATISLOVE</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: PATISLOVE. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-027" available="true">
+        <url>https://example.com/?test-offer=vendor-test-027</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+027</picture>
+        <categoryId>1</categoryId>
+        <vendor>OYLUM</vendor>
+        <name>ТЕСТОВЫЙ товар — OYLUM</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: OYLUM. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-028" available="true">
+        <url>https://example.com/?test-offer=vendor-test-028</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+028</picture>
+        <categoryId>1</categoryId>
+        <vendor>ULKER</vendor>
+        <name>ТЕСТОВЫЙ товар — ULKER</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: ULKER. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-029" available="true">
+        <url>https://example.com/?test-offer=vendor-test-029</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+029</picture>
+        <categoryId>1</categoryId>
+        <vendor>BISCOLATA</vendor>
+        <name>ТЕСТОВЫЙ товар — BISCOLATA</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: BISCOLATA. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-030" available="true">
+        <url>https://example.com/?test-offer=vendor-test-030</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+030</picture>
+        <categoryId>1</categoryId>
+        <vendor>OZMO</vendor>
+        <name>ТЕСТОВЫЙ товар — OZMO</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: OZMO. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-031" available="true">
+        <url>https://example.com/?test-offer=vendor-test-031</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+031</picture>
+        <categoryId>1</categoryId>
+        <vendor>BOOMBASTIC</vendor>
+        <name>ТЕСТОВЫЙ товар — BOOMBASTIC</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: BOOMBASTIC. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-032" available="true">
+        <url>https://example.com/?test-offer=vendor-test-032</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+032</picture>
+        <categoryId>1</categoryId>
+        <vendor>ИДС Боржоми, Грузия</vendor>
+        <name>ТЕСТОВЫЙ товар — ИДС Боржоми, Грузия</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: ИДС Боржоми, Грузия. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-033" available="true">
+        <url>https://example.com/?test-offer=vendor-test-033</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+033</picture>
+        <categoryId>1</categoryId>
+        <vendor>автодело</vendor>
+        <name>ТЕСТОВЫЙ товар — автодело</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: автодело. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-034" available="true">
+        <url>https://example.com/?test-offer=vendor-test-034</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+034</picture>
+        <categoryId>1</categoryId>
+        <vendor>japanparts</vendor>
+        <name>ТЕСТОВЫЙ товар — japanparts</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: japanparts. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-035" available="true">
+        <url>https://example.com/?test-offer=vendor-test-035</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+035</picture>
+        <categoryId>1</categoryId>
+        <vendor>Яндекс</vendor>
+        <name>ТЕСТОВЫЙ товар — Яндекс</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Яндекс. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-036" available="true">
+        <url>https://example.com/?test-offer=vendor-test-036</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+036</picture>
+        <categoryId>1</categoryId>
+        <vendor>GRUNDFOS</vendor>
+        <name>ТЕСТОВЫЙ товар — GRUNDFOS</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: GRUNDFOS. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-037" available="true">
+        <url>https://example.com/?test-offer=vendor-test-037</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+037</picture>
+        <categoryId>1</categoryId>
+        <vendor>Alma Valley</vendor>
+        <name>ТЕСТОВЫЙ товар — Alma Valley</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Alma Valley. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-038" available="true">
+        <url>https://example.com/?test-offer=vendor-test-038</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+038</picture>
+        <categoryId>1</categoryId>
+        <vendor>Врачи РФ</vendor>
+        <name>ТЕСТОВЫЙ товар — Врачи РФ</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Врачи РФ. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-039" available="true">
+        <url>https://example.com/?test-offer=vendor-test-039</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+039</picture>
+        <categoryId>1</categoryId>
+        <vendor>Чайка отель</vendor>
+        <name>ТЕСТОВЫЙ товар — Чайка отель</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Чайка отель. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-040" available="true">
+        <url>https://example.com/?test-offer=vendor-test-040</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+040</picture>
+        <categoryId>1</categoryId>
+        <vendor>Ивановская фармацевтическая фабрика</vendor>
+        <name>ТЕСТОВЫЙ товар — Ивановская фармацевтическая фабрика</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Ивановская фармацевтическая фабрика. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-041" available="true">
+        <url>https://example.com/?test-offer=vendor-test-041</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+041</picture>
+        <categoryId>1</categoryId>
+        <vendor>Teva Pharmaceutical Private Co Ltd</vendor>
+        <name>ТЕСТОВЫЙ товар — Teva Pharmaceutical Private Co Ltd</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Teva Pharmaceutical Private Co Ltd. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-042" available="true">
+        <url>https://example.com/?test-offer=vendor-test-042</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+042</picture>
+        <categoryId>1</categoryId>
+        <vendor>Дерматологические Лаборатории Урьяж</vendor>
+        <name>ТЕСТОВЫЙ товар — Дерматологические Лаборатории Урьяж</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: Дерматологические Лаборатории Урьяж. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-043" available="true">
+        <url>https://example.com/?test-offer=vendor-test-043</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+043</picture>
+        <categoryId>1</categoryId>
+        <vendor>ЛЕККО</vendor>
+        <name>ТЕСТОВЫЙ товар — ЛЕККО</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: ЛЕККО. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+      <offer id="vendor-test-044" available="true">
+        <url>https://example.com/?test-offer=vendor-test-044</url>
+        <picture>https://placehold.co/300x250/png?text=TEST+044</picture>
+        <categoryId>1</categoryId>
+        <vendor>MAUNFELD</vendor>
+        <name>ТЕСТОВЫЙ товар — MAUNFELD</name>
+        <description>ТЕСТОВЫЙ оффер для проверки тега vendor: MAUNFELD. Демонстрационные данные; товар не предназначен для продажи.</description>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
