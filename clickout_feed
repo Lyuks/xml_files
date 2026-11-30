@@ -38,7 +38,13 @@
         <name>Тест</name>
         <description>Клиника доктора Генрика</description>
       </offer>
-
+      <offer id="clickout-ethiopian-001" available="true">
+        <url>https://www.ethiopianairlines.com/</url>
+        <categoryId>1</categoryId>
+        <vendor>Ethiopian Airlines Group</vendor>
+        <name>Авиабилеты Ethiopian Airlines</name>
+        <description>Перелёты авиакомпании Ethiopian Airlines.</description>
+      </offer>
     </offers>
   </shop>
 </yml_catalog>
