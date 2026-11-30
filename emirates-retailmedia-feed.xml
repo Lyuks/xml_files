@@ -27,6 +27,13 @@
         <name>Отель Чайка</name>
         <description>Отель «Чайка» в Лазаревском</description>
       </offer>
+      <offer id="ethiopian-001" available="true">
+        <url>https://www.ethiopianairlines.com/</url>
+        <categoryId>1</categoryId>
+        <vendor>Ethiopian Airlines Group</vendor>
+        <name>Авиабилеты Ethiopian Airlines</name>
+        <description>Перелёты авиакомпании Ethiopian Airlines.</description>
+      </offer>
     </offers>
   </shop>
 </yml_catalog>
