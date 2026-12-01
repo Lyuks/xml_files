@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-01T00:00:00+03:00">
+  <shop>
+    <name>Аптека АСНА</name>
+    <company>ООО «АСНА»</company>
+    <url>https://www.asna.ru/</url>
+    <categories>
+      <category id="1">Тестовые товары</category>
+      <category id="2">Товары и услуги</category>
+    </categories>
+    <offers>
+      <offer id="okko-test-001" available="true">
+        <url>https://www.asna.ru/</url>
+        <picture>https://raw.githubusercontent.com/myraygunbarrel/xml_files/okko-pharmacy-feeds/images/okko/okko-test-product.png</picture>
+        <categoryId>1</categoryId>
+        <vendor>Окко</vendor>
+        <name>Тестовый товар Окко</name>
+        <description>Тестовый товар для проверки продвижения бренда Окко</description>
+      </offer>
+      <offer id="medsi-asna-test-001" available="true">
+        <url>https://asna.ru/</url>
+        <picture>https://placehold.co/300x250/png?text=MEDSI</picture>
+        <categoryId>1</categoryId>
+        <vendor>Медси</vendor>
+        <name>Тестовый товар Медси</name>
+        <description>Тестовый товар для проверки продвижения бренда Медси</description>
+      </offer>
+      <offer id="emex-test-002" available="true">
+        <url>https://www.sberleasing.ru/</url>
+        <categoryId>2</categoryId>
+        <vendor>Сбербанк Лизинг</vendor>
+        <name>Лизинг автомобилей</name>
+        <description>Автомобили и коммерческий транспорт в лизинг для бизнеса.</description>
+      </offer>
+      <offer id="emex-test-003" available="true">
+        <url>https://sberbankins.ru/</url>
+        <categoryId>2</categoryId>
+        <vendor>СберСтрахование</vendor>
+        <name>Страхование автомобиля</name>
+        <description>Страхование автомобиля для защиты в дороге.</description>
+      </offer>
+      <offer id="clickout-genrik-001" available="true">
+        <url>https://planetazdorovo.ru/</url>
+        <categoryId>2</categoryId>
+        <vendor>Клиника доктора Генрика</vendor>
+        <name>Тест</name>
+        <description>Клиника доктора Генрика</description>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
