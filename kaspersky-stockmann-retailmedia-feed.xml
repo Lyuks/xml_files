@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-02T00:00:00+03:00">
+  <shop>
+    <name>Kaspersky и СТОКМАНН</name>
+    <company>Clickout</company>
+    <url>https://github.com/Lyuks/xml_files</url>
+    <currencies>
+      <currency rate="1" id="RUR" />
+    </currencies>
+    <categories>
+      <category id="1">Товары и услуги</category>
+    </categories>
+    <offers>
+      <offer id="27576" available="true">
+        <vendor>Kaspersky</vendor>
+        <name>Касперский</name>
+        <url>https://www.citilink.ru/about/delivery/</url>
+        <price>354</price>
+        <currencyId>RUR</currencyId>
+        <picture>https://content.s2.citilink.ru/22_msk_cl_1690902281.jpg</picture>
+        <delivery>false</delivery>
+        <pickup>true</pickup>
+        <pickup-options>
+          <option days="1" cost="0" />
+        </pickup-options>
+        <description>Все о врачах в РФ</description>
+        <barcode>4602242007487</barcode>
+      </offer>
+      <offer id="clickout-stockmann-001" available="true">
+        <url>https://stockmann.ru/</url>
+        <categoryId>1</categoryId>
+        <vendor>СТОКМАНН</vendor>
+        <name>Одежда, обувь и товары для дома</name>
+        <description>Одежда, обувь, аксессуары и товары для дома в интернет-магазине СТОКМАНН.</description>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
