@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-02T00:00:00+03:00">
+  <shop>
+    <name>Level.Travel</name>
+    <company>ООО «Академия Сервиса»</company>
+    <url>https://level.travel/</url>
+    <categories>
+      <category id="1">Авиабилеты</category>
+      <category id="2">Отели</category>
+    </categories>
+    <offers>
+      <offer id="emirates-001" available="true">
+        <url>https://customer.level.travel/emirates</url>
+        <picture>https://media.bizj.us/view/img/1655801/a380-emirates.jpg</picture>
+        <categoryId>1</categoryId>
+        <vendor>Emirates</vendor>
+        <name>Авиабилеты Emirates</name>
+        <description>Перелёты авиакомпании Emirates</description>
+      </offer>
+      <offer id="9142868" available="true">
+        <url>https://level.travel/hotels/9142868-Chajka</url>
+        <picture>https://img.cdn.level.travel/hotels/9142868/0614d9a74e054827f0d63d385147ef2d.jpg</picture>
+        <categoryId>2</categoryId>
+        <vendor>Чайка отель</vendor>
+        <name>Отель Чайка</name>
+        <description>Отель «Чайка» в Лазаревском</description>
+      </offer>
+      <offer id="clickout-ethiopian-001" available="true">
+        <url>https://www.ethiopianairlines.com/</url>
+        <categoryId>1</categoryId>
+        <vendor>Ethiopian Airlines Group</vendor>
+        <name>Авиабилеты Ethiopian Airlines</name>
+        <description>Перелёты авиакомпании Ethiopian Airlines.</description>
+      </offer>
+      <offer id="aeroflot-001" available="true">
+        <url>https://www.aeroflot.ru/</url>
+        <categoryId>1</categoryId>
+        <vendor>Аэрофлот</vendor>
+        <name>Авиабилеты Аэрофлот</name>
+        <description>Перелёты авиакомпании Аэрофлот.</description>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
