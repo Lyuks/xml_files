@@ -39,6 +39,13 @@
         <name>Авиабилеты Аэрофлот</name>
         <description>Перелёты авиакомпании Аэрофлот.</description>
       </offer>
+      <offer id="etihad-001" available="true">
+        <url>https://www.etihad.com/</url>
+        <categoryId>1</categoryId>
+        <vendor>Etihad Airways</vendor>
+        <name>Авиабилеты Etihad Airways</name>
+        <description>Перелёты авиакомпании Etihad Airways.</description>
+      </offer>
     </offers>
   </shop>
 </yml_catalog>
