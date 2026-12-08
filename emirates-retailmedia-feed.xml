@@ -9,6 +9,7 @@
       <category id="1">Авиабилеты</category>
       <category id="2">Отели</category>
       <category id="3">Туризм</category>
+      <category id="4">Банковские услуги</category>
     </categories>
 
     <offers>
@@ -35,6 +36,13 @@
         <vendor>Department of Culture and Tourism - Abu Dhabi</vendor>
         <name>Откройте для себя Абу-Даби</name>
         <description>Пляжный отдых, знаменитые музеи и достопримечательности Абу-Даби. Вдохновляйтесь и планируйте путешествие с Department of Culture and Tourism - Abu Dhabi.</description>
+      </offer>
+      <offer id="rshb-001" available="true">
+        <url>https://www.rshb.ru/</url>
+        <categoryId>4</categoryId>
+        <vendor>РСХБ</vendor>
+        <name>Банковские услуги РСХБ</name>
+        <description>Банковские продукты и услуги Россельхозбанка.</description>
       </offer>
     </offers>
   </shop>
