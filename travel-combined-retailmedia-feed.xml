@@ -7,6 +7,7 @@
     <categories>
       <category id="1">Авиабилеты</category>
       <category id="2">Отели</category>
+      <category id="3">Банковские услуги</category>
     </categories>
     <offers>
       <offer id="emirates-001" available="true">
@@ -45,6 +46,13 @@
         <vendor>Etihad Airways</vendor>
         <name>Авиабилеты Etihad Airways</name>
         <description>Перелёты авиакомпании Etihad Airways.</description>
+      </offer>
+      <offer id="rshb-001" available="true">
+        <url>https://www.rshb.ru/</url>
+        <categoryId>3</categoryId>
+        <vendor>РСХБ</vendor>
+        <name>Банковские услуги РСХБ</name>
+        <description>Банковские продукты и услуги Россельхозбанка.</description>
       </offer>
     </offers>
   </shop>
