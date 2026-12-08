@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-08T00:00:00+03:00">
+  <shop>
+    <name>Тестовый фид вендоров</name>
+    <company>Тестовый магазин</company>
+    <url>https://example.com/</url>
+    <categories>
+      <category id="1">Тестовые товары и услуги</category>
+    </categories>
+    <offers>
+      <offer id="test-vendor-x-001" available="true">
+        <url>https://example.com/</url>
+        <categoryId>1</categoryId>
+        <vendor>Тестовый вендор X</vendor>
+        <name>Тестовый оффер вендора X</name>
+        <description>Тестовый оффер для проверки продвижения вендора X.</description>
+      </offer>
+      <offer id="yandex-001" available="true">
+        <url>https://ya.ru/</url>
+        <categoryId>1</categoryId>
+        <vendor>Яндекс</vendor>
+        <name>Сервисы Яндекса</name>
+        <description>Поиск и сервисы Яндекса.</description>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
