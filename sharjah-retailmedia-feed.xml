@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-16T00:00:00+03:00">
+  <shop>
+    <name>Visit Sharjah</name>
+    <company>Sharjah Commerce &amp; Tourism Development Authority</company>
+    <url>https://www.visitsharjah.com/</url>
+    <categories>
+      <category id="1">Туризм</category>
+    </categories>
+    <offers>
+      <offer id="sharjah-tourism-001" available="true">
+        <url>https://www.visitsharjah.com/</url>
+        <categoryId>1</categoryId>
+        <vendor>Sharjah Commerce &amp; Tourism Development Authority</vendor>
+        <name>Откройте для себя Шарджу</name>
+        <description>Достопримечательности, культура и отдых в Шардже. Планируйте путешествие с Visit Sharjah.</description>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
