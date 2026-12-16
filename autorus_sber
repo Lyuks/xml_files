@@ -32,6 +32,13 @@
         <name>Страхование автомобиля</name>
         <description>Страхование автомобиля для защиты в дороге.</description>
       </offer>
+      <offer id="autorus-test-004" available="true">
+        <url>https://www.autorus.ru/</url>
+        <categoryId>1</categoryId>
+        <vendor>Бакиев Рустем Эдемович</vendor>
+        <name>Бакиев Рустем Эдемович</name>
+        <description>Предложение вендора Бакиев Рустем Эдемович.</description>
+      </offer>
     </offers>
   </shop>
 </yml_catalog>
