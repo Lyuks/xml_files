@@ -4,14 +4,13 @@
     <name>Level.Travel</name>
     <company>ООО «Академия Сервиса»</company>
     <url>https://level.travel/</url>
-
     <categories>
       <category id="1">Авиабилеты</category>
       <category id="2">Отели</category>
       <category id="3">Туризм</category>
       <category id="4">Банковские услуги</category>
+      <category id="5">Развлечения</category>
     </categories>
-
     <offers>
       <offer id="emirates-001" available="true">
         <url>https://customer.level.travel/emirates</url>
@@ -43,6 +42,13 @@
         <vendor>РСХБ</vendor>
         <name>Банковские услуги РСХБ</name>
         <description>Банковские продукты и услуги Россельхозбанка.</description>
+      </offer>
+      <offer id="regions-entertainment-001" available="true">
+        <url>https://dreamisland.ru/</url>
+        <categoryId>5</categoryId>
+        <vendor>РЕГИОНЫ-Энтертейнмент</vendor>
+        <name>Парк развлечений «Остров Мечты»</name>
+        <description>Посещение парка развлечений «Остров Мечты» в Москве.</description>
       </offer>
     </offers>
   </shop>

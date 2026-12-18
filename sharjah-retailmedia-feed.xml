@@ -6,6 +6,7 @@
     <url>https://www.visitsharjah.com/</url>
     <categories>
       <category id="1">Туризм</category>
+      <category id="2">Развлечения</category>
     </categories>
     <offers>
       <offer id="sharjah-tourism-001" available="true">
@@ -14,6 +15,13 @@
         <vendor>Sharjah Commerce &amp; Tourism Development Authority</vendor>
         <name>Откройте для себя Шарджу</name>
         <description>Достопримечательности, культура и отдых в Шардже. Планируйте путешествие с Visit Sharjah.</description>
+      </offer>
+      <offer id="regions-entertainment-001" available="true">
+        <url>https://dreamisland.ru/</url>
+        <categoryId>2</categoryId>
+        <vendor>РЕГИОНЫ-Энтертейнмент</vendor>
+        <name>Парк развлечений «Остров Мечты»</name>
+        <description>Посещение парка развлечений «Остров Мечты» в Москве.</description>
       </offer>
     </offers>
   </shop>
