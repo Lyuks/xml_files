@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-24T11:48:07+03:00">
+  <shop>
+    <name>Старый Мельник и Яндекс</name>
+    <company>Тестовый магазин</company>
+    <url>https://github.com/Lyuks/xml_files</url>
+    <categories>
+      <category id="1">Товары и услуги</category>
+    </categories>
+    <offers>
+      <offer id="stary-melnik-001" available="true">
+        <url>https://napitkivmeste.ru/istoriya-brendov/staryj-melnik/</url>
+        <categoryId>1</categoryId>
+        <vendor>Старый Мельник</vendor>
+        <name>Старый Мельник из Бочонка Мягкое Безалкогольное</name>
+        <description>Безалкогольное пиво «Старый Мельник из Бочонка Мягкое».</description>
+      </offer>
+      <offer id="yandex-001" available="true">
+        <url>https://ya.ru/</url>
+        <categoryId>1</categoryId>
+        <vendor>Яндекс</vendor>
+        <name>Сервисы Яндекса</name>
+        <description>Поиск и сервисы Яндекса.</description>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
