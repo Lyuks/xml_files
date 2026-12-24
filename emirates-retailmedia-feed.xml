@@ -50,6 +50,13 @@
         <name>Парк развлечений «Остров Мечты»</name>
         <description>Посещение парка развлечений «Остров Мечты» в Москве.</description>
       </offer>
+      <offer id="grab-001" available="true">
+        <url>https://www.grab.com/</url>
+        <categoryId>3</categoryId>
+        <vendor>Grab</vendor>
+        <name>Поездки с Grab</name>
+        <description>Заказ поездок из аэропорта и по городу в странах Юго-Восточной Азии.</description>
+      </offer>
     </offers>
   </shop>
 </yml_catalog>
